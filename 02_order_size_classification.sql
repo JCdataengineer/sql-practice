@@ -1,4 +1,4 @@
-Classify each order as 'Large' (revenue >= 200), 'Medium' (>= 50), or 'Small'. Exclude cancelled orders. Count the orders and sum the revenue for each size.
+--Classify each order as 'Large' (revenue >= 200), 'Medium' (>= 50), or 'Small'. Exclude cancelled orders. Count the orders and sum the revenue for each size.
 
 WITH classification AS (
 	SELECT *,
