@@ -1,4 +1,4 @@
-Total revenue by country—considering only delivered orders—including only countries with more than 100 delivered orders, sorted by revenue in descending order.
+--Total revenue by country—considering only delivered orders—including only countries with more than 100 delivered orders, sorted by revenue in descending order.
 
 SELECT 
 	country,
