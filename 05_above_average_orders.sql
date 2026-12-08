@@ -1,4 +1,4 @@
-Using two chained CTEs: the first calculates revenue per order, and the second filters for orders where the revenue exceeds the overall average. Then, it displays the average revenue of those orders, broken down by category.
+--Using two chained CTEs: the first calculates revenue per order, and the second filters for orders where the revenue exceeds the overall average. Then, it displays the average revenue of those orders, broken down by category.
 
 WITH 
 revenue_per_order AS (
